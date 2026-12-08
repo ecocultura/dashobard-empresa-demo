@@ -4,6 +4,8 @@ Dashboard interactivo de una sola página que convierte un libro de Excel con da
 
 Funciona **sin internet y sin instalar nada**: es un único archivo HTML que se abre con doble clic.
 
+se puede visitar en este link:   https://ecocultura.github.io/dashobard-empresa-demo/
+
 > [!IMPORTANT]
 > ## ⚠️ Datos 100 % ficticios
 > **Andina Industrial S.A.S. no existe.** Todos los datos de este repositorio (empresa, empleados, clientes, ventas, finanzas, proyectos, cifras, fechas, nombres y cargos) fueron **generados sintéticamente** con fines de demostración, práctica de análisis de datos y visualización.
